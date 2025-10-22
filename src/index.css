@@ -1,0 +1,15 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.props{
+  border: 2px solid black;
+  padding: 10px;
+  margin: 10px 0;
+}
+.studentList{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
