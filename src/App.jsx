@@ -6,11 +6,16 @@ import StudentList from "./components/StudentList";
 import StudentListTwo from "./components/StudentListTwo";
 import ReactEvent from "./components/ReactEvent";
 import ConditionRendering from "./components/ConditionRendering";
-import logicalAndOperator from "./components/LogicalAndOperator";
+import LogicalOperator from "./components/LogicalOperator";
 import TenaryOperator from "./components/TenaryOperator";
 import ReactState from "./components/ReactState";
 import ReactForm from "./components/ReactForm";
 import CssModule from "./components/cssmodules/CssModule";
+import ReactUseEffect from "./components/ReactUseEffect";
+import FormHook from "./components/react-hook-form/FormHook";
+import User from "./components/User";
+import FetchingApi from "./components/fetching-api/FetchingApi";
+import UsingAsynAwait from "./components/fetching-api/UsingAsynAwait";
 
 function App() {
   const name = "Gladys";
@@ -67,9 +72,9 @@ function App() {
         <ConditionRendering isLoggedIn={true} />
       </section>
 
-      <h1>Logical && Operator</h1>
+      <h1>Logical  Operator</h1>
       <section className="props">
-        <logicalAndOperator brand="" name = "Iphone 14 Pro Max" />
+        <logicalOperator brand="" name = "Iphone 14 Pro Max" />
       </section>
 
       <h1>Tenary Operator</h1>
@@ -90,6 +95,31 @@ function App() {
       <h1>Css Module</h1>
       <section className="props">
         <CssModule/>
+      </section>
+
+      <h1>React UseEffect</h1>
+      <section className="props">
+        <ReactUseEffect/>
+      </section>
+
+      <h1>React Hook Form</h1>
+      <section className="props">
+        <FormHook/>
+      </section>
+      
+      <h1>React Context</h1>
+      <section className="props">
+        <User/>
+      </section>
+
+      <h1>Fetching API</h1>
+      <section className="props">
+        <FetchingApi/>
+      </section>
+
+      <h1>Using Asyn Wait</h1>
+      <section className="props">
+        <UsingAsynAwait/>
       </section>
        
     

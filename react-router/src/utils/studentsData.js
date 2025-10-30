@@ -1,0 +1,60 @@
+const students = [
+  {
+    id: 1,
+    name: "Gladys",
+    slug: "gladys",
+    age: 22,
+    gender: "Female",
+    state: "Oyo state",
+  },
+  {
+    id: 2,
+    name: "Labeebah",
+    slug: "labeebah",
+    age: 22,
+    gender: "Female",
+    state: "Oyo state",
+  },
+  {
+    id: 3,
+    name: "Muizat",
+    slug: "muizat",
+    age: 20,
+    gender: "Female",
+    state: "Osun state",
+  },
+  {
+    id: 4,
+    name: "Habeeb",
+    slug: "habeeb",
+    age: 24,
+    gender: "Male",
+    state: "Abeokuta",
+  },
+  {
+    id: 5,
+    name: "Quadri",
+    slug: "quadri",
+    age: 25,
+    gender: "Male",
+    state: "Oyo state",
+  },
+  {
+    id: 6,
+    name: "Ismail",
+    slug: "ismail",
+    age: 25,
+    gender: "Male",
+    state: "Oyo state",
+  },
+  {
+    id: 7,
+    name: "Qoyuum",
+    slug: "qoyuum",
+    age: 25,
+    gender: "Male",
+    state: "Oyo state",
+  },
+];
+
+export default students;

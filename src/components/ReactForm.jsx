@@ -3,7 +3,7 @@ import { useState } from "react"
 const ReactForm = () => {
     const [name, setName] = useState("")
 
-    const handleChange =() =>{
+    const handleChange =(name) =>{
        setName (name.target.value) 
     }
     const handleSubmit = (e) =>{
